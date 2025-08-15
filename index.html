@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energía Solar en Colombia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+    <h1>Energía Solar en Colombia ☀️</h1>
+    <p>El futuro energético de nuestro país está en el sol.</p>
+</header>
+
+<main>
+    <section id="que-es-solar">
+        <h2>¿Qué es la Energía Solar?</h2>
+        <p>
+            La energía solar es la energía que proviene del sol en forma de radiación electromagnética. Esta energía es captada y convertida en electricidad o calor mediante el uso de tecnologías como los paneles fotovoltaicos y los colectores solares. Es considerada una de las fuentes de energía renovable más prometedoras, ya que es inagotable y no produce emisiones de gases de efecto invernadero durante su operación.
+        </p>
+    </section>
+
+    <section id="ventajas-solar">
+        <h2>Ventajas</h2>
+        <ul>
+            <li>**Sostenibilidad Ambiental:** Es una fuente de energía limpia y renovable que no produce contaminantes atmosféricos.</li>
+            <li>**Reducción de Costos:** Disminuye la dependencia de los combustibles fósiles y puede reducir significativamente la factura de electricidad a largo plazo.</li>
+            <li>**Bajo Mantenimiento:** Los paneles solares requieren un mantenimiento mínimo, lo que los hace una inversión duradera.</li>
+            <li>**Acceso a Zonas Remotas:** Permite generar electricidad en lugares sin acceso a la red eléctrica tradicional.</li>
+        </ul>
+    </section>
+
+    <section id="desventajas-solar">
+        <h2>Desventajas</h2>
+        <ul>
+            <li>**Coste Inicial Elevado:** La instalación inicial de un sistema solar puede ser costosa.</li>
+            <li>**Intermitencia:** La generación de energía depende de la luz solar, por lo que no produce electricidad durante la noche o en días muy nublados.</li>
+            <li>**Requisitos de Espacio:** Se necesita un espacio considerable para instalar los paneles, especialmente para grandes cantidades de energía.</li>
+        </ul>
+    </section>
+
+    <section id="grafico-uso">
+        <h2>Uso de Energías en Colombia</h2>
+        <canvas id="miGrafico"></canvas>
+    </section>
+
+    <section id="calculadora-co2">
+        <h2>Calculadora de Consumo y Emisiones de CO2</h2>
+        <p>Ingresa tu consumo mensual de energía para calcular tu impacto anual.</p>
+        <div class="calculadora-content">
+            <label for="consumoMensual">Consumo mensual (kW):</label>
+            <input type="number" id="consumoMensual" placeholder="Ej: 200">
+            <button onclick="calcularConsumo()">Calcular</button>
+            <div id="resultadoCalculadora" class="resultado-box"></div>
+        </div>
+    </section>
+
+    <section id="datos-tabla">
+        <h2>Datos de Consumo Energético</h2>
+        <table id="tabla-datos">
+            <thead>
+                <tr>
+                    <th>País</th>
+                    <th>Consumo kW</th>
+                    <th>Emisiones CO2 kg</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </section>
+</main>
+
+    <footer>
+        <p>&copy; 2025 Energía Renovable</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
